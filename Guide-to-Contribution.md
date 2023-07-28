@@ -1,6 +1,6 @@
-# Contributing to Dashboard Semantic Layer
+# Contributing to Dashboard API Layer
 
-Welcome to Dashboard Semantic Layer! We are excited that you are interested in contributing to our open-source project. Your contributions will help make our APIs faster and more robust for the community.
+Welcome to Dashboard API Layer! We are excited that you are interested in contributing to our open-source project. Your contributions will help make our APIs faster and more robust for the community.
 
 ## Table of Contents
 1. [Introduction](#introduction)
@@ -33,14 +33,14 @@ To contribute to the project, you will need to set up your local development env
 
 ### Fork the Repository
 
-Fork the Dashboard Semantic Layer repository by clicking on the "Fork" button at the top right of the repository page. This will create a copy of the project under your GitHub account.
+Fork the Dashboard API Layer repository by clicking on the "Fork" button at the top right of the repository page. This will create a copy of the project under your GitHub account.
 
 ### Clone the Repository
 
 Clone the forked repository to your local machine using the following command:
 
 ```
-git clone https://github.com/your-username/dashboard-semantic-layer.git
+git clone https://github.com/your-username/dashboard-api-layer.git
 ```
 
 ### Setting up the Development Environment
@@ -119,8 +119,8 @@ We follow a code of conduct to ensure an inclusive and respectful community. Be 
 
 ## 10. License
 
-By contributing to Dashboard Semantic Layer, you agree that your contributions will be licensed under the project's chosen license. Make sure to read and understand the project's license before submitting any contributions.
+By contributing to Dashboard API Layer, you agree that your contributions will be licensed under the project's chosen license. Make sure to read and understand the project's license before submitting any contributions.
 
 ---
 
-Thank you for your interest in contributing to Dashboard Semantic Layer! We value and appreciate your efforts in making our project better for everyone. Happy coding!
+Thank you for your interest in contributing to Dashboard API Layer! We value and appreciate your efforts in making our project better for everyone. Happy coding!
