@@ -1,1 +1,1 @@
-Welcome to the dashboard-semantic-layer wiki!
+Welcome to Frolic!
