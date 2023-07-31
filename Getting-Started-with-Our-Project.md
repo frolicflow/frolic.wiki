@@ -2,7 +2,15 @@ Welcome and thank you for choosing our project to build your next awesome projec
 
 ## Step 1: Setup the Project in Your Local Environment
 
-To set up the project in your local environment, please follow the detailed instructions provided in our [Setup Guide](https://www.example.com/setup-guide). This guide will walk you through the installation process and help you get the project up and running on your computer.
+To set up the project in your local environment : 
+
+1. Clone the Repository
+2. Use docker to run the database
+```
+docker-compose up --build
+```
+
+You can start using the docker container path to query your data.
 
 ## Step 2: Setup Your Database Connection
 
