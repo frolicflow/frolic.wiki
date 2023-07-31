@@ -45,19 +45,28 @@ This endpoint is used to retrieve data based on specified metrics, dimensions, a
 ```
 
 ### Request Body Description
-- `metrics` (array): An array of objects representing the metrics to be calculated for the data.
-  - `field` (string): The field on which the metric will be applied.
-  - `aggregate_operator` (string): The aggregation operator to be used for the metric (e.g., "sum", "average", "count", etc.).
+- `metrics` (array, required): An array of objects representing the metrics to be calculated for the data.
+  - `field` (string, required): The field on which the metric will be applied.
+  - `aggregate_operator` (string, optional): The aggregation operator to be used for the metric. Accepted Values:
+    - "sum" - Calculate the sum of the values in the field.
+    - "avg" - Calculate the average of the values in the field.
+    - "count" - Count the number of values in the field.
+    - "max" - Find the maximum value in the field.
+    - "min" - Find the minimum value in the field.
 
 - `dimensions` (array): An array of objects representing the dimensions to group the data by.
   - `field` (string): The field on which the grouping will be performed.
-  - `transformations` (string, optional): The transformation to be applied to the dimension (e.g., "month", "year", etc.).
+  - `transformations` (string, optional): The transformation to be applied to the dimension. Use this to transform the column:
+    - "month" - Convert the datetime field to month.
+    - "year" - Convert the datetime field to year.
 
 - `filters` (array, optional): An array of objects representing the filters to apply on the data.
   - `dimension` (object): The dimension to which the filter will be applied.
-    - `field` (string): The field on which the filter will be applied.
-    - `transformations` (string, optional): The transformation to be applied to the filter (e.g., "year", "month", etc.).
-  - `filter_operator` (string): The filter operator (e.g., "=", ">", "<", etc.).
+    - same as dimension object
+  - `filter_operator` (string): The filter operator. Accepted values : 
+    - "<" 
+    - "=" 
+    - ">"
   - `filter_value` (string): The value to be used for filtering.
 
 ### Sample Request
