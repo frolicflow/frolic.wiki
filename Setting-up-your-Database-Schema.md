@@ -1,5 +1,3 @@
-# Setting up your Database Schema
-
 Follow these steps to set up your database schema for the project:
 
 ## Step 1: Connect your Database
