@@ -1,7 +1,8 @@
 # Connecting Your Own Database
 
-Supported Databases : 
--MYSQL
+Supported Databases :
+ 
+- **MYSQL**
 
 To connect your own database with the project, you'll need to update the `.env` file in the root directory of the project. The `.env` file contains environment variables that the application uses to access the database. Here are the steps to get your database set up:
 
