@@ -40,7 +40,7 @@ Fork the Frolic repository by clicking on the "Fork" button at the top right of 
 Clone the forked repository to your local machine using the following command:
 
 ```
-git clone https://github.com/your-username/dashboard-api-layer.git
+git clone https://github.com/your-username/frolic.git
 ```
 
 ### Setting up the Development Environment
